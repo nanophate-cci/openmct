@@ -231,6 +231,7 @@ jobs:
             - generate_and_store_version_and_filesystem_artifacts
 workflows:
   overall-circleci-commit-status: #These jobs run on every commit
+    max_auto_reruns: 2
     jobs:
       - lint:
           name: node16-lint
