@@ -249,6 +249,7 @@ workflows:
           node-version: lts/hydrogen
 
   the-nightly: #These jobs do not run on PRs, but against master at night
+    max_auto_reruns: 2
     jobs:
       - unit-test:
           name: node16-chrome-nightly
